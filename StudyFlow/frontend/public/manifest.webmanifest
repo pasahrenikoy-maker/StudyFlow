@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "StudyFlow — планировщик учёбы",
+  "short_name": "StudyFlow",
+  "description": "Задачи, расписание, заметки и фокус-таймер в одном приложении.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6fb",
+  "theme_color": "#111629",
+  "icons": [{"src":"/icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

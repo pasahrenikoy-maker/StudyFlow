@@ -1,0 +1,6 @@
+{
+  "appId": "com.studyflow.student",
+  "appName": "StudyFlow",
+  "webDir": "dist",
+  "server": {"androidScheme": "https"}
+}
